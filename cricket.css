@@ -1,0 +1,32 @@
+
+       body {
+            text-align: center;
+        }
+.choice-button {
+    height: 100px;
+    width: 100px;
+    border: none;
+    margin: 10px;
+    background-color: rgb(131, 238, 131);
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.choice-image {
+    height: 75px;
+
+}
+
+.choice-reset {
+       height: 80px;
+    width: 80px;
+    border: none;
+    margin: 10px;
+    background-color: rgb(251, 3, 3);
+    border-radius: 55px;
+    cursor: pointer; 
+}
+
+.choice-reseet {
+    height: 55px;
+}
